@@ -1,0 +1,28 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+    }
+  },
+  "pages": [
+    { "path": "pages/home/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/discover/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/publish/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/messages/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/messages/conversation", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/edit", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/records", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/services", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/settings", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/service-list/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/service-detail/index", "style": { "navigationStyle": "custom" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "人在商湖",
+    "navigationBarBackgroundColor": "#F4EDDD",
+    "backgroundColor": "#F4EDDD"
+  }
+}

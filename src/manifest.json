@@ -1,0 +1,16 @@
+{
+  "name": "人在商湖",
+  "appid": "",
+  "description": "校园生活服务界面原型",
+  "versionName": "0.1.0",
+  "versionCode": "10",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  },
+  "vueVersion": "3"
+}
